@@ -10,7 +10,7 @@ const bricolage = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Deuteronomy Shop | Clarks Thrift & Suede Renewal",
+  title: "Deuteronomy Shop | Clarks & Suede Renewal",
   description: "Authentic Clarks thrift and custom suede restoration.",
 };
 
